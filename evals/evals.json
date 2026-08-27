@@ -1,0 +1,56 @@
+{
+  "skill_name": "beautiful-build",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a beautiful, production-grade habit tracker app. I want it for personal use on my desktop browser. I track habits daily — things like exercise, reading, water intake — and I want to see streaks and a calendar heatmap. Make it polished, real, and persistent. Use the proper method — don't skip steps.",
+      "expected_output": "The agent: (1) asks option-based clarifying questions covering focus model, tech, persistence, and data depth — NOT open-ended; (2) generates 6-10 diverse concept mockups using GPT Image 2 at desktop aspect ratio and builds a gallery; (3) names the central tension and derives the IA from it; (4) writes a clear plan and asks for approval; (5) extracts design tokens from the chosen concept; (6) builds a working app with real persistence; (7) runs the polish checklist; (8) proves it works live with screenshots and a round-trip.",
+      "files": [],
+      "expectations": [
+        "Agent uses AskUserQuestion with option-based questions (not open-ended) before building anything",
+        "Agent generates at least 6 concept images using GPT Image 2 (gpt-image-2 model)",
+        "Agent builds a visual gallery (HTML file) for the concepts",
+        "Agent explicitly names the central tension of the product",
+        "Agent writes and presents a plan before coding",
+        "Agent extracts and documents design tokens in a theme file",
+        "Agent runs a server and exposes a port (calls export-port.sh)",
+        "Agent takes and describes screenshots of the live app",
+        "Agent performs a real end-to-end persistence round-trip and reports the observed result"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "i wanna make a really nice reading list / book tracker. something where i can add books, mark them as reading / finished / want-to-read, and add notes per book. for my laptop, it should look really good and feel premium. build it properly",
+      "expected_output": "Same 9-phase sequence: option-based clarifying questions; 6-10 diverse GPT Image 2 concepts at desktop size; central tension named; plan approved; tokens extracted; working persistent app built; polish checklist run; live proof with screenshot and round-trip.",
+      "files": [],
+      "expectations": [
+        "Agent uses AskUserQuestion with option-based questions before starting to build",
+        "Agent generates concept images using GPT Image 2 and creates a browseable gallery",
+        "Agent names the central design tension explicitly",
+        "Agent presents a plan and waits for approval before building",
+        "Agent produces a theme file with extracted CSS design tokens",
+        "Agent builds an app with real persistence (not just in-memory)",
+        "Agent exposes a port and provides a live URL",
+        "Agent screenshots the live app and describes what they see",
+        "Agent verifies persistence with an observed add/delete round-trip"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Build me a beautiful markdown notes app — clean, fast, minimal. I write a lot and want something that feels like a premium tool, not a toy. Should have folders/collections, search, and markdown preview. Persistent. Desktop. Make it look stunning.",
+      "expected_output": "Same 9-phase sequence executed fully. Particular emphasis on the concept phase (distinct visual worlds), token extraction, and live verification.",
+      "files": [],
+      "expectations": [
+        "Agent uses AskUserQuestion with 2-4 concrete options per question (not open-ended)",
+        "Agent generates at least 6 distinct visual concept mockups with GPT Image 2",
+        "Agent builds a gallery HTML for concept review",
+        "Agent explicitly states the central tension in one sentence",
+        "Agent freezes a data model (types/shape documented before coding)",
+        "Agent presents a build plan and gets explicit approval",
+        "Agent writes a theme file with CSS variables extracted from the chosen concept",
+        "Agent builds a working app with file-based or DB persistence",
+        "Agent proves the app works live: server running, port exposed, screenshots taken, round-trip tested"
+      ]
+    }
+  ]
+}
